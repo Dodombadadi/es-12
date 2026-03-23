@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Calcolo Percentuale</title>
+</head>
+<body>
+
+<h2>Calcolo percentuale</h2>
+
+<label>Numero (n):</label>
+<input type="number" id="numero"><br><br>
+
+<label>Percentuale (t):</label>
+<input type="number" id="percentuale"><br><br>
+
+<button onclick="calcola()">Calcola</button>
+
+<p id="risultato"></p>
+
+<script>
+function calcola() {
+    let n = document.getElementById("numero").value;
+    let t = document.getElementById("percentuale").value;
+
+    let risultato = (n * t) / 100;
+
+    document.getElementById("risultato").innerHTML =
+        "Risultato: " + risultato;
+}
+</script>
+
+</body>
+</html>
+
